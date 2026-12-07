@@ -142,6 +142,7 @@ If you find this repo useful, please consider STARing this list and feel free to
 * [Colosseum: A Benchmark for Evaluating Generalization for Robotic Manipulation](https://github.com/robot-colosseum/robot-colosseum) Based on RLBench
 * [LeRobot: State-of-the-art Machine Learning for real-world robotics](https://github.com/huggingface/lerobot) From HuggingFace.
 * [HumanoidBench: Simulated Humanoid Benchmark for Whole-Body Locomotion and Manipulation](https://github.com/carlosferrazza/humanoid-bench)
+* [Unitree Box-Carrying Bench](https://github.com/guma-robots/unitree-box-carrying-bench) Zero-dependency 7-state humanoid box-carrying FSM scaffold, G1/H2-X workspace & payload safety guard, and offline simulation replay evaluator.
 
 ---
 ## Datasets
