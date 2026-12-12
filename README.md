@@ -119,6 +119,7 @@ If you find this repo useful, please consider STARing this list and feel free to
 * [RoboHive](https://github.com/vikashplus/robohive)
 * [mujoco_menagerie: High-quality models for MuJoCo](https://github.com/google-deepmind/mujoco_menagerie)
 * [so101-nexus](https://github.com/johnsutor/so101-nexus): Full-stack robot learning for the SO-101 arm (teleoperation, imitation learning, RL) in MuJoCo, with a GPU-parallel NVIDIA Warp backend.
+* [Modo](https://github.com/CLICKPCLICK/modo-sim): Push-T and Push-L tasks in MuJoCo (Gymnasium API) with datasets, a Diffusion Policy baseline, and a benchmark that checks whether learned world models rank policies like physics.
 
 ### SAPIEN-based
 * [ManiSkill3](https://github.com/haosulab/ManiSkill)
