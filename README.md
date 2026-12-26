@@ -150,5 +150,7 @@ If you find this repo useful, please consider STARing this list and feel free to
 * [RH20T: A Comprehensive Robotic Dataset for Learning Diverse Skills in One-Shot](https://rh20t.github.io/) Currently the largest single robotic dataset for manipulation. It contains over **110K robot episodes**, **110K corresponding human demonstrations**, over **50 million frames** and over **140 tasks**. 
 * [Physical AI Atlas](https://github.com/PlbKin190/physical-ai-atlas-data) — Curated bilingual (FR/EN) knowledge base of the physical AI ecosystem: 13 datasets covering humanoid robots, robotic platforms, VLA models, embedded AI chips, simulators and labs. Hand-verified with per-entity dates, CC BY 4.0. Browsable at [d-fairy.fr/atlas](https://www.d-fairy.fr/atlas/).
 
+* [Mulligan Manipulation Datasets](https://huggingface.co/mulligan) — 224 MIT-licensed real-robot (Insert Marker, Thread Nut, Route Cable; 2,550 blinded paired evaluations) and simulated human-in-the-loop manipulation datasets plus 180 checkpoints from *Mulligan: Performance-Guided Data Collection for Efficient On-Robot Learning* ([arXiv:2610.05882](https://arxiv.org/abs/2610.05882), [project](https://mulligan.page/), [Policy Arena](https://arena.mulligan.page/)).
+
 ## :books: License
 This repository is released under the [MIT license](LICENSE).
