@@ -103,6 +103,7 @@ If you find this repo useful, please consider STARing this list and feel free to
 * [Isaac-ManipulaRL](https://github.com/cypypccpy/Isaac-ManipulaRL)
 * [Unitree Go2 Omniverse](https://github.com/abizovnuralem/go2_omniverse)
 * [unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco)
+* [RoboRookie](https://github.com/Elvin-yk/RoboRookie) [[Paper](https://arxiv.org/abs/2612.26252)] Eval-only photorealistic dual-arm tabletop manipulation benchmark (Isaac Sim 5.1) for generalist multimodal agents, featuring 5 domestic hidden-state search tasks (unknown K >= 0, autonomous `done()`) and 2 topological manipulation tasks.
 
 ### MuJoCo-based
 * [dm_control: DeepMind Infrastructure for Physics-Based Simulation](https://github.com/deepmind/dm_control)
