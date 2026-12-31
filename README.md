@@ -105,6 +105,7 @@ If you find this repo useful, please consider STARing this list and feel free to
 * [unitree_mujoco](https://github.com/unitreerobotics/unitree_mujoco)
 
 ### MuJoCo-based
+* [BotsTest AI Lab: Zero-Install Browser MuJoCo 4.2.0 WASM Robotics Simulation Workbench (74 Menagerie Robots & 3-Tier Tasks)](https://ai.botstest.com/)
 * [dm_control: DeepMind Infrastructure for Physics-Based Simulation](https://github.com/deepmind/dm_control)
 * [dm_robotics: Libraries, tools, and tasks created and used for Robotics research at DeepMind](https://github.com/deepmind/dm_robotics)
 * [DMControl Generalization Benchmark 2](https://github.com/aalmuzairee/dmcgb2)
